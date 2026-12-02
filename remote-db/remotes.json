@@ -4,7 +4,13 @@
     {
       "id": "R01",
       "name": "BPL Google TV voice remote (keyboard key)",
-      "aka": ["RESORB LED 603 VC (voice) / LED 603 NVC (non-voice)", "Upix Remote No. 1393", "7SEVEN / LipiWorld / Marman BPL-V1", "SV 55UE5530 remote", "ANM 'BPL Original tv remote (voice command)'"],
+      "aka": [
+        "RESORB LED 603 VC (voice) / LED 603 NVC (non-voice)",
+        "Upix Remote No. 1393",
+        "7SEVEN / LipiWorld / Marman BPL-V1",
+        "SV 55UE5530 remote",
+        "ANM 'BPL Original tv remote (voice command)'"
+      ],
       "look": "Grey-blue matte body; red power top-right, LED top-left; row Input / Mute / Settings; round D-pad with OK; row Back / Home / Menu; one bar Vol- / Mic / Vol+; Netflix + Prime Video; YouTube + Keyboard key; 'BPL' printed at bottom.",
       "connectivity": "IR + Bluetooth (voice). Pairing: BACK + HOME ~10 s within 30 cm (RESORB listing).",
       "images": [
@@ -16,42 +22,82 @@
   ],
   "tv_models": [
     {
-      "brand": "BPL", "model": "65U-E5530", "aka": "65UE5530", "series": "Home Theatre Harman QLED (MAX)", "os": "Google TV",
-      "remote": "R01", "status": "confirmed",
+      "brand": "BPL",
+      "model": "65U-E5530",
+      "aka": "65UE5530",
+      "series": "Home Theatre Harman QLED (MAX)",
+      "os": "Google TV",
+      "remote": "R01",
+      "status": "confirmed",
       "evidence": [
         "Google Lens exact/visual match of user photo to TV listings: Flipkart itmffa7c9a07f61d, JioMart 65UE5530, Navin Mart",
         "Remote listings naming it: RESORB LED 603 (Amazon B0H6JJDDRZ, Flipkart), ANM Remotes, 'Compatible with BPL 65UE5530 QLED 4K Android TV | Non-Voice' (Amazon)"
       ]
     },
     {
-      "brand": "BPL", "model": "55U-E5530", "aka": "55UE5530", "series": "Home Theatre Harman QLED MAX", "os": "Google TV",
-      "remote": "R01", "status": "confirmed",
+      "brand": "BPL",
+      "model": "55U-E5530",
+      "aka": "55UE5530",
+      "series": "Home Theatre Harman QLED MAX",
+      "os": "Google TV",
+      "remote": "R01",
+      "status": "confirmed",
       "evidence": [
         "Google Lens visual match to JioMart TV listing 'BPL 139 cm (55 inch) Home Theater Harman QLED MAX TV ... 55UE5530'",
         "Remote listings: SV 55UE5530 (Amazon B0H122T256), ANM Remotes"
       ]
     },
     {
-      "brand": "BPL", "model": "55U-E5330", "aka": "55UE5330", "series": "Home Theatre Harman 4K (non-QLED)", "os": "Google TV",
-      "remote": "R01", "status": "confirmed",
+      "brand": "BPL",
+      "model": "55U-E5330",
+      "aka": "55UE5330",
+      "series": "Home Theatre Harman 4K (non-QLED)",
+      "os": "Google TV",
+      "remote": "R01",
+      "status": "confirmed",
       "evidence": [
         "YouTube unboxing 'BPL 55 4k Home Theatre Harman Tv | BPL 55UE5330' (Tech With Shakir, https://www.youtube.com/watch?v=YRXoqJV5EZM) - remote from box shown at 1:51-1:59, identical to R01 (frames saved)",
         "IndiaMART listing: in the box '1 N IR + BT Remote'"
       ]
     },
     {
-      "brand": "BPL", "model": "50U-E5530", "aka": "50UE5530", "series": "Home Theatre Harman QLED", "os": "Google TV (Android 11)",
-      "remote": "R01", "status": "likely",
-      "evidence": ["Same Harman QLED series as 55/65U-E5530; bpl.in spec 'Infrared + Bluetooth Enabled Remote'. No remote photo seen yet."]
+      "brand": "BPL",
+      "model": "50U-E5530",
+      "aka": "50UE5530",
+      "series": "Home Theatre Harman QLED",
+      "os": "Google TV (Android 11)",
+      "remote": "R01",
+      "status": "likely",
+      "evidence": [
+        "Same Harman QLED series as 55/65U-E5530; bpl.in spec 'Infrared + Bluetooth Enabled Remote'. No remote photo seen yet.",
+        "YouTube Ytu60m_zRiA (Tv wala 3.0) checked via AI description - remote not shown."
+      ]
     },
     {
-      "brand": "BPL", "model": "43U-E5330", "aka": "43UE5330", "series": "Home Theatre Harman 4K", "os": "Google TV",
-      "remote": "R01", "status": "likely",
-      "evidence": ["Same Harman 4K series as 55U-E5330 (confirmed). bpl.in: 'Infrared + Bluetooth Enabled Remote'. No remote photo seen yet."]
+      "brand": "BPL",
+      "model": "43U-E5330",
+      "aka": "43UE5330",
+      "series": "Home Theatre Harman 4K",
+      "os": "Google TV",
+      "remote": "R01",
+      "status": "confirmed (low-res video)",
+      "evidence": [
+        "YouTube 'BPL 43 GOOGLE TV MODEL NO 43U-E5330' (Abdul Salam, https://www.youtube.com/watch?v=65B7xMIrJto): box label 43U-E5330 lists '1N Remote Control'; at 0:30 the in-box remote (in plastic) shows R01 layout - grey body, 3 top keys, round D-pad, Back/Home/Menu row, two columns of OTT keys, BPL logo. Video is 360p so keyboard key not individually readable.",
+        "Same Harman 4K series as 55U-E5330 (confirmed)."
+      ],
+      "images": [
+        "images/R01_youtube_43UE5330_AbdulSalam_30s.jpg",
+        "images/R01_youtube_43UE5330_AbdulSalam_30s_crop.png"
+      ]
     },
     {
-      "brand": "BPL", "model": "43U-E5340", "aka": "43UE5340", "series": "Home Theatre Onkyo 4K", "os": "Google TV",
-      "remote": "R01", "status": "unverified",
+      "brand": "BPL",
+      "model": "43U-E5340",
+      "aka": "43UE5340",
+      "series": "Home Theatre Onkyo 4K",
+      "os": "Google TV",
+      "remote": "R01",
+      "status": "unverified",
       "evidence": [
         "Only ANM Remotes lists it with R01.",
         "Conflict: BPL manual for sibling 43F-E5340 shows a different remote (has Account, EPG, Next/Previous, JioHotstar keys).",
@@ -59,29 +105,69 @@
       ]
     },
     {
-      "brand": "BPL", "model": "43F-E5340", "series": "Home Theatre Onkyo FHD", "os": "Google TV",
-      "remote": "R02", "status": "mismatch",
-      "evidence": ["BPL user manual (43F-E5340_User_Manual) lists keys: Account, Voice, Settings, EPG, KeyBoard, Next/Previous, Netflix, YouTube, Prime Video, JioHotstar."]
+      "brand": "BPL",
+      "model": "43F-E5340",
+      "series": "Home Theatre Onkyo FHD",
+      "os": "Google TV",
+      "remote": "R02",
+      "status": "mismatch",
+      "evidence": [
+        "BPL user manual (43F-E5340_User_Manual) lists keys: Account, Voice, Settings, EPG, KeyBoard, Next/Previous, Netflix, YouTube, Prime Video, JioHotstar."
+      ]
     },
     {
-      "brand": "BPL", "model": "32H-E5340 / 32H-E5341", "series": "Home Theatre Onkyo HD", "os": "Google TV",
-      "remote": "R02", "status": "mismatch",
-      "evidence": ["BPL user manual (32H-E5340_32H-E5341) - same key list as 43F-E5340."]
+      "brand": "BPL",
+      "model": "32H-E5340 / 32H-E5341",
+      "series": "Home Theatre Onkyo HD",
+      "os": "Google TV",
+      "remote": "R02",
+      "status": "mismatch",
+      "evidence": [
+        "BPL user manual (32H-E5340_32H-E5341) - same key list as 43F-E5340."
+      ]
     },
     {
-      "brand": "BPL", "model": "43QF5540", "series": "Onkyo QLED", "os": "Google TV",
-      "remote": "R03", "status": "mismatch",
-      "evidence": ["BPL user manual (User_Manual_43QF5540) lists Account, EPG, Live TV, FAV, Next/Previous, JioHotstar keys (no keyboard key)."]
+      "brand": "BPL",
+      "model": "43QF5540",
+      "series": "Onkyo QLED",
+      "os": "Google TV",
+      "remote": "R03",
+      "status": "mismatch",
+      "evidence": [
+        "BPL user manual (User_Manual_43QF5540) lists Account, EPG, Live TV, FAV, Next/Previous, JioHotstar keys (no keyboard key)."
+      ]
     },
     {
-      "brand": "BPL", "model": "43U-E7540", "aka": "43UE7540", "series": "Home Theatre Onkyo QLED", "os": "WebOS 2.0",
-      "remote": "R04", "status": "mismatch",
-      "evidence": ["YouTube review (Telugu techworld, https://www.youtube.com/watch?v=1otDt4Kao3Q) transcript: ships with a 'Smart Magic Remote', same as LG TV remote."]
+      "brand": "BPL",
+      "model": "43U-E7540",
+      "aka": "43UE7540",
+      "series": "Home Theatre Onkyo QLED",
+      "os": "WebOS 2.0",
+      "remote": "R04",
+      "status": "mismatch",
+      "evidence": [
+        "YouTube review (Telugu techworld, https://www.youtube.com/watch?v=1otDt4Kao3Q) transcript: ships with a 'Smart Magic Remote', same as LG TV remote."
+      ]
     }
   ],
   "other_remotes_pending_photo": [
-    {"id": "R02", "name": "BPL Onkyo Google TV remote (Account/EPG/JioHotstar keys)", "source": "BPL manuals 43F-E5340, 32H-E5340", "photo": "not yet captured"},
-    {"id": "R03", "name": "BPL Onkyo QLED Google TV remote (Live TV / FAV keys)", "source": "BPL manual 43QF5540", "photo": "not yet captured"},
-    {"id": "R04", "name": "BPL WebOS Magic Remote (LG-style)", "source": "YouTube 1otDt4Kao3Q", "photo": "not yet captured"}
+    {
+      "id": "R02",
+      "name": "BPL Onkyo Google TV remote (Account/EPG/JioHotstar keys)",
+      "source": "BPL manuals 43F-E5340, 32H-E5340",
+      "photo": "not yet captured"
+    },
+    {
+      "id": "R03",
+      "name": "BPL Onkyo QLED Google TV remote (Live TV / FAV keys)",
+      "source": "BPL manual 43QF5540",
+      "photo": "not yet captured"
+    },
+    {
+      "id": "R04",
+      "name": "BPL WebOS Magic Remote (LG-style)",
+      "source": "YouTube 1otDt4Kao3Q",
+      "photo": "not yet captured"
+    }
   ]
 }
