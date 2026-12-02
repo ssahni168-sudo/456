@@ -27,6 +27,20 @@
       "images": [
         "images/R05_user-photo_samsung-BN59-01315L.jpg"
       ]
+    },
+    {
+      "id": "R06",
+      "name": "Panasonic speaker/home-theatre remote HT63 (87-309500-00R), aftermarket",
+      "aka": [
+        "LRIPL HT63",
+        "LipiWorld HT63 87-309500-00R",
+        "NIJ / Akshita / KRITEX / BhalTech 87-309500-00R HT63"
+      ],
+      "look": "Small black IR remote, 12 rubber keys: POWER, Mute; -, +, EQ; Prev, Play/Pause, Next; AUX, USB, BT; MODE. Printed 'PANA-SONIC SPEAKER SYSTEM 87-309500-00R HT63'.",
+      "connectivity": "IR, no pairing",
+      "images": [
+        "images/R06_user-photo_panasonic-HT63-87-309500-00R.jpg"
+      ]
     }
   ],
   "tv_models": [
@@ -201,6 +215,15 @@
       "status": "related-official",
       "evidence": [
         "Samsung India official page lists these for BN59-01315M (same body, sibling code) - not 01315L itself"
+      ]
+    },
+    {
+      "brand": "Panasonic",
+      "model": "SC-HTS160GWK (2.1 soundbar, 160W)",
+      "remote": "R06",
+      "status": "unverified",
+      "evidence": [
+        "Only an aggregator listing (mica.ms) groups NIJ 87-309500-00R HT63 with 'Panasonic Surround Sound Speakers SC-HTS160GWK'. Sellers (LipiWorld, NIJ, Akshita, KRITEX, BhalTech) list no device models - only 'Compatible Device: 87-309500-00R Panasonic System'."
       ]
     }
   ],
