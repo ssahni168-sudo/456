@@ -46,13 +46,15 @@
       "id": "R07",
       "name": "VG Smart 'Android based' LED TV IR remote (APP key, ZEE5/Hotstar/Prime/YouTube)",
       "aka": [
-        "TIZOQ 'Compatible with VG LED Smart TVs | YouTube, Zi5' (Amazon.in)"
+        "VG001 (LipiWorld, Amazon B0HFZYFGY8: IR, 43 buttons, 'Compatible Device: VG Led TV')",
+        "TIZOQ 'Compatible with VG LED Smart TVs | YouTube, Zi5, Disney+' (Amazon.in)"
       ],
       "look": "Black IR remote, VG logo at bottom; Power/Mute; number pad with HDMI 0 USB; APP; MENU/SOURCE; D-pad OK/ENTER; EXIT/INFO; YouTube (red) ZEE5 (green) Disney+Hotstar (yellow) Prime Video (blue); VOL/CH rockers with Home and mouse keys; media keys; FAV SLEEP ASPECT. No printed model code.",
       "connectivity": "IR",
       "images": [
         "images/R07_user-photo_VG-smart-tv-APP-ZEE5.jpg"
-      ]
+      ],
+      "visual_lookup": "Logo-masked Google Lens: 3 exact matches, all VG (TIZOQ x2, LipiWorld VG001). Similar-looking but not exact: WORLDTECH, iConic/Croma, Akai/Croma, Eco Vision/Kodak remotes."
     }
   ],
   "tv_models": [
