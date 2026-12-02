@@ -41,6 +41,18 @@
       "images": [
         "images/R06_user-photo_panasonic-HT63-87-309500-00R.jpg"
       ]
+    },
+    {
+      "id": "R07",
+      "name": "VG Smart 'Android based' LED TV IR remote (APP key, ZEE5/Hotstar/Prime/YouTube)",
+      "aka": [
+        "TIZOQ 'Compatible with VG LED Smart TVs | YouTube, Zi5' (Amazon.in)"
+      ],
+      "look": "Black IR remote, VG logo at bottom; Power/Mute; number pad with HDMI 0 USB; APP; MENU/SOURCE; D-pad OK/ENTER; EXIT/INFO; YouTube (red) ZEE5 (green) Disney+Hotstar (yellow) Prime Video (blue); VOL/CH rockers with Home and mouse keys; media keys; FAV SLEEP ASPECT. No printed model code.",
+      "connectivity": "IR",
+      "images": [
+        "images/R07_user-photo_VG-smart-tv-APP-ZEE5.jpg"
+      ]
     }
   ],
   "tv_models": [
@@ -224,6 +236,42 @@
       "status": "unverified",
       "evidence": [
         "Only an aggregator listing (mica.ms) groups NIJ 87-309500-00R HT63 with 'Panasonic Surround Sound Speakers SC-HTS160GWK'. Sellers (LipiWorld, NIJ, Akshita, KRITEX, BhalTech) list no device models - only 'Compatible Device: 87-309500-00R Panasonic System'."
+      ]
+    },
+    {
+      "brand": "VG",
+      "model": "VG 32\" HD Ready LED Smart Android Based TV",
+      "remote": "R07",
+      "status": "likely",
+      "evidence": [
+        "Flipkart VG 32-inch Smart Android Based TV; VG smart (non-Google) TVs use this APP/mouse-key remote style. Not seen side by side."
+      ]
+    },
+    {
+      "brand": "VG",
+      "model": "VG 43\" (108 cm) Full HD LED Smart Android Based TV",
+      "remote": "R07",
+      "status": "likely",
+      "evidence": [
+        "vgdigi.com lists it; YouTube review 'VG 43 Inch Full HD Smart Android TV' (XrlbwguDeRg) not checked for remote."
+      ]
+    },
+    {
+      "brand": "VG",
+      "model": "VG32HAB1SYHZ43E",
+      "remote": "R07",
+      "status": "unverified",
+      "evidence": [
+        "Gadgets Now spec page only (box: Television, Remote...)."
+      ]
+    },
+    {
+      "brand": "VG",
+      "model": "VG55UGV08 (VG QLED Google TV)",
+      "remote": "R07",
+      "status": "mismatch",
+      "evidence": [
+        "ANM Remotes sells a different Bluetooth/voice Google TV remote for it."
       ]
     }
   ],
