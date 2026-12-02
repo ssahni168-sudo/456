@@ -18,6 +18,15 @@
         "images/R01_youtube_55UE5330_TechWithShakir_111s.jpg",
         "images/R01_youtube_55UE5330_TechWithShakir_115s.jpg"
       ]
+    },
+    {
+      "id": "R05",
+      "name": "Samsung BN59-01315L (aftermarket 'Suitable for Samsung', India)",
+      "look": "Black IR remote; number pad; VOL/CH rockers; Netflix, Prime Video, ZEE5 keys; A/B/C/D colour keys; model BN59-01315L printed at bottom. Sibling of BN59-01315M (genuine India, Netflix/Prime/ZEE5).",
+      "connectivity": "IR, no voice, no pairing",
+      "images": [
+        "images/R05_user-photo_samsung-BN59-01315L.jpg"
+      ]
     }
   ],
   "tv_models": [
@@ -147,6 +156,51 @@
       "status": "mismatch",
       "evidence": [
         "YouTube review (Telugu techworld, https://www.youtube.com/watch?v=1otDt4Kao3Q) transcript: ships with a 'Smart Magic Remote', same as LG TV remote."
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "UA43TE50FAKXXL / UA43TE50AAKXXL (43TE50)",
+      "remote": "R05",
+      "status": "likely",
+      "evidence": [
+        "Flipkart LipiWorld BN59-01315L listing (itm1710b4adca6c1)"
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "UA32TE40FAKXXL / UA32TE40AAKXXL (32TE40)",
+      "remote": "R05",
+      "status": "likely",
+      "evidence": [
+        "Flipkart LipiWorld BN59-01315L listing (itm1710b4adca6c1)"
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "UA32T4340BKXXL",
+      "remote": "R05",
+      "status": "likely",
+      "evidence": [
+        "Amazon OKDEAL BN59-01315L listing (B0CWYNQVG6)"
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "UA32T4380AKXXL",
+      "remote": "R05",
+      "status": "likely",
+      "evidence": [
+        "Amazon OKDEAL BN59-01315L listing (B0CWYNQVG6)"
+      ]
+    },
+    {
+      "brand": "Samsung",
+      "model": "UA43/50/55/58/70TU7200 (KXXL/KBXL/KLXL)",
+      "remote": "R05",
+      "status": "related-official",
+      "evidence": [
+        "Samsung India official page lists these for BN59-01315M (same body, sibling code) - not 01315L itself"
       ]
     }
   ],
