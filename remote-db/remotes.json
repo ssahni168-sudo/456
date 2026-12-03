@@ -55,6 +55,19 @@
         "images/R07_user-photo_VG-smart-tv-APP-ZEE5.jpg"
       ],
       "visual_lookup": "Logo-masked Google Lens: 3 exact matches, all VG (TIZOQ x2, LipiWorld VG001). Similar-looking but not exact: WORLDTECH, iConic/Croma, Akai/Croma, Eco Vision/Kodak remotes."
+    },
+    {
+      "id": "R08",
+      "name": "LG AI Magic Remote MR26GA (India part AKB30086808), 2026",
+      "aka": [
+        "AN-MR26GA",
+        "AKB30086801 / AKB30087803 (other-region part numbers, same MR26GA body)"
+      ],
+      "look": "Dark grey, red power, heart/favourite key, INPUT, AI key, GUIDE, Home, 123; wheel+D-ring; Back, Settings; long VOL/CH rocker; Netflix | Prime Video, Sony LIV | JioHotstar, LG Channels | Apps (India layout). Back label: Magic Remote MODEL MR26GA, R-C-LGE-MR26GA, AKB30086808, Made in China.",
+      "connectivity": "Bluetooth + IR, voice, air-mouse pointer; needs pairing",
+      "images": [
+        "images/R08_user-photo_LG-MR26GA-AKB30086808.jpg"
+      ]
     }
   ],
   "tv_models": [
@@ -274,6 +287,78 @@
       "status": "mismatch",
       "evidence": [
         "ANM Remotes sells a different Bluetooth/voice Google TV remote for it."
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "43NU870BPLA / 43NU875BPLA / 43NU880BPLA / 43NU885BPLA",
+      "remote": "R08",
+      "status": "confirmed",
+      "evidence": [
+        "LG India official page AKB30086808 - Compatible Model list"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "50NU870BPLA / 50NU875BPLA / 50NU880BPLA / 50NU885BPLA",
+      "remote": "R08",
+      "status": "confirmed",
+      "evidence": [
+        "LG India official page AKB30086808 - Compatible Model list"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "55NU870BPLA / 55NU875BPLA / 55NU880BPLA / 55NU885BPLA",
+      "remote": "R08",
+      "status": "confirmed",
+      "evidence": [
+        "LG India official page AKB30086808 - Compatible Model list"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "65NU870BPLA / 65NU875BPLA / 65NU880BPLA / 65NU885BPLA",
+      "remote": "R08",
+      "status": "confirmed",
+      "evidence": [
+        "LG India official page AKB30086808 - Compatible Model list"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "75NU870BPLA / 75NU875BPLA / 75NU880BPLA / 75NU885BPLA",
+      "remote": "R08",
+      "status": "confirmed",
+      "evidence": [
+        "LG India official page AKB30086808 - Compatible Model list"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "85NU870BPLA / 85NU875BPLA / 85NU880BPLA / 85NU885BPLA",
+      "remote": "R08",
+      "status": "confirmed",
+      "evidence": [
+        "LG India official page AKB30086808 - Compatible Model list"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "2026 OLED W6/G6/C6/B6, MRGB 95B (US list)",
+      "remote": "R08",
+      "status": "likely",
+      "evidence": [
+        "LG US page MR26GA; India variant keys differ (JioHotstar/Sony LIV)"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "2024-2025 webOS TVs",
+      "remote": "R08",
+      "status": "unverified",
+      "evidence": [
+        "Sellers/YouTube (Labra Tech) say MR26GA also works with 2024/2025 LG TVs after pairing; not on LG India list"
       ]
     }
   ],
