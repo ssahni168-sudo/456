@@ -345,20 +345,23 @@
     },
     {
       "brand": "LG",
-      "model": "2026 OLED W6/G6/C6/B6, MRGB 95B (US list)",
-      "remote": "R08",
-      "status": "likely",
-      "evidence": [
-        "LG US page MR26GA; India variant keys differ (JioHotstar/Sony LIV)"
-      ]
-    },
-    {
-      "brand": "LG",
       "model": "2024-2025 webOS TVs",
       "remote": "R08",
       "status": "unverified",
       "evidence": [
         "Sellers/YouTube (Labra Tech) say MR26GA also works with 2024/2025 LG TVs after pairing; not on LG India list"
+      ]
+    },
+    {
+      "brand": "LG",
+      "model": "OLED55G6PLA / OLED65G6PLA / OLED77G6PLA / OLED83G6PLA / OLED97G6PLA / OLED42C6PLA / OLED48C6PLA / OLED55C6PLA / OLED55C6XLA / OLED65C6PLA / OLED65C6XLA / OLED77C6PLA / OLED83C6PLA / OLED55B6PLA / OLED65B6PLA",
+      "remote": "R08",
+      "status": "likely",
+      "evidence": [
+        "LG US lists OLED W6/G6/C6/B6 as compatible with MR26GA (series level).",
+        "LG India model pages (e.g. OLED55C6PLA, OLED55B6PLA, OLED55G6PLA) say 'AI Magic Remote' but do not name the part number.",
+        "Not on LG India AKB30086808 compatible list (only NU870/875/880/885). Checked AKB76046609 page: that is the 2025 remote for UA82 series, not these OLEDs.",
+        "Model list supplied by user's ChatGPT research 2026-12-03."
       ]
     }
   ],
